@@ -1,4 +1,4 @@
-# CSE233 - Operating Systems Project
+# CSE233 - Operating Systems ass
 
 ## Project Overview
 This project contains simple C programs created for the Operating Systems course. It demonstrates process creation, file linking, and shared library inspection.
