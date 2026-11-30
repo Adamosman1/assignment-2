@@ -1,0 +1,39 @@
+
+
+1) process_creation.c
+fork() 
+function is used to create a new process called a child process.
+
+2) file1.c and file2.c
+
+These two files work together to create one executable program.
+by linker 
+The linker connects both files and produces one executable file.
+
+3) simple_program.c
+is a basic program to print message 
+
+Makefile
+
+A Makefile helps automate the process of building and executing C programs.
+
+
+- all Compiles the three programs included in the project.
+- run Executes the programs and displays the shared libraries using ldd.
+
+
+
+
+
+
+Linker and Loader
+
+1) Linker
+
+The linker is responsible for combining object files to create an executable program.
+
+
+2) Loader
+
+The loader is responsible for preparing the executable program to run.
+and It loads the program into memory and starts its execution.
